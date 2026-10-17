@@ -4,3 +4,5 @@ data/raw/
 
 .ipynb_checkpoints/
 __pycache__/
+
+data/processed/clean.csv
