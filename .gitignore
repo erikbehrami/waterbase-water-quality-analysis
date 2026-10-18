@@ -6,3 +6,4 @@ data/raw/
 __pycache__/
 
 data/processed/clean.csv
+data/processed/subset.csv
