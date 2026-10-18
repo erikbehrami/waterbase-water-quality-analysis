@@ -1,0 +1,10 @@
+# Python 3.12 — create a venv first:  py -3.12 -m venv .venv && .venv\Scripts\activate
+pandas>=3.0
+numpy>=2.0
+pyarrow>=17            # fast string backend for pandas
+matplotlib>=3.9
+seaborn>=0.13
+jupyter
+ipykernel
+requests               # used by notebook 01 to download the raw data
+zipfile-deflate64      # the EEA measurement zip uses Deflate64, unsupported by stdlib zipfile
