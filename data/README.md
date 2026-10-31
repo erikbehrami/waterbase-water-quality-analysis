@@ -25,10 +25,12 @@ Files the notebooks use, all inside `data/raw/`:
 | File | Produced by | Consumed by |
 |---|---|---|
 | `subset.csv` (1.24 GB — gitignored, committed as **`subset.csv.gz`**, 69 MB) | notebook 01 | notebook 02 |
-| `clean.csv` (gitignored), `clean_monthly.csv`, `clean_annual.csv` | notebook 02 | notebooks 03+ |
-| `final.csv` | notebook 03 | notebooks 04+ |
+| `clean.csv.gz`, `clean_monthly.csv.gz`, `clean_annual.csv.gz` | notebook 02 | notebooks 03+ |
+| `final.csv.gz` (3,069,341 feature-engineered measurements) | notebook 03 | notebooks 04+ |
+| `sample_stratified.csv.gz` (5% country × parameter × year sample) | notebook 03 | efficient modelling and visual checks |
+| `pca_scores.csv.gz` (site × year × analysed-matrix PCA scores) | notebook 03 | exploration and visualisation |
 
-Files over GitHub's 100 MB limit are gitignored and, where feasible, committed as `.csv.gz` instead.
+Large CSV outputs are committed as `.csv.gz`; pandas reads them directly without manual decompression.
 After cloning, recreate `subset.csv` either by running notebook 01 (needs the raw data) or directly from
 the committed archive — from the repo root:
 

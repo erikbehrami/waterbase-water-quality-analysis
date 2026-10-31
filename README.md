@@ -21,15 +21,23 @@ unpacks exactly what is needed into `data/raw/`), or follow [data/README.md](dat
 
 | # | Notebook | What it does |
 |---|---|---|
-| 01 | `01_collection_integration.ipynb` | Download & document the data, filter the 28.5 GB measurements table in chunks to the project scope, join the monitoring sites table, data quality report → **`subset.csv`** |
-| 02 | `02_cleaning_missing_values.ipynb` | Missing-value analysis & strategy, duplicates, units, categories, monthly/annual aggregation → **`clean.csv`**, `clean_monthly.csv`, `clean_annual.csv` |
-| 03 | `03_features_transformation.ipynb` | Feature engineering (season, exceeds-EU-limit flag, …), discretization, scaling, PCA → **`final.csv`** |
+| 01 | `01_collection_integration.ipynb` | Download & document the data, filter the 28.5 GB measurements table in chunks to the project scope, join the monitoring sites table, data quality report → **`subset.csv.gz`** |
+| 02 | `02_cleaning_missing_values.ipynb` | Missing-value analysis & strategy, duplicates, units, categories, monthly/annual aggregation → **`clean.csv.gz`**, `clean_monthly.csv.gz`, `clean_annual.csv.gz` |
+| 03 | `03_features_transformation.ipynb` | Stratified sampling, feature selection/creation, EU-limit flag, discretization, binarization, log transform, scaling, encoding and matrix-aware PCA → **`final.csv.gz`**, `sample_stratified.csv.gz`, `pca_scores.csv.gz` |
 | 04 | `04_outlier_detection.ipynb` | IQR, Z-scores, Isolation Forest / LOF, method comparison |
 | 05 | `05_remove_incorrect.ipynb` | Separate real extremes from errors, check against EU limits |
 | 06 | `06_exploration.ipynb` | Summary statistics, distributions, correlations, PCA |
 | 07 | `07_static_viz.ipynb` | Static charts (matplotlib/seaborn, PNG) |
 | 08 | `08_multidimensional_viz.ipynb` | Parallel coordinates, PCA biplot, heatmaps, Plotly |
 | — | Interactive dashboard | Power BI / Tableau: map, trends, filters — *link will appear here* |
+
+## Phase 1 outputs
+
+- `final.csv.gz`: 3,069,341 cleaned measurements with selected and engineered features.
+- `sample_stratified.csv.gz`: reproducible 5% country × parameter × year sample (154,228 rows).
+- `pca_scores.csv.gz`: matrix-aware PCA scores for 88,249 site × year × matrix records.
+
+Notebook 03 preserves `Water (total)` and `Water (dissolved)` as separate matrices in PCA. Its PCA is preliminary: outlier detection and removal belong to Phase 2, after which PCA is rerun in notebook 06.
 
 ## Repository layout
 
