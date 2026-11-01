@@ -52,3 +52,9 @@ notebooks/       the numbered pipeline above
 EEA, *Waterbase – Water Quality ICM*, 2026 release (`v2025_1` tables), published under the
 [EEA standard re-use policy](https://www.eea.europa.eu/en/legal-notice). Measurements are reported by
 the member countries through the WISE-6 data flow.
+
+## License
+
+The source code and notebooks in this repository are licensed under the
+[MIT License](LICENSE). The Waterbase dataset is not covered by the MIT License
+and remains subject to the original EEA terms and re-use policy.
