@@ -9,3 +9,4 @@ jupyter
 ipykernel
 requests               # used by notebook 01 to download the raw data
 zipfile-deflate64      # the EEA measurement zip uses Deflate64, unsupported by stdlib zipfile
+scipy>=1.11           # Spearman correlation in Phase II
