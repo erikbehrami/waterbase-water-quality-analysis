@@ -1,0 +1,9 @@
+parameterWaterBodyCategory,procedureAnalysedMatrix,complete_occasions,selected_occasions,model_id,status,if_threshold,lof_threshold,if_flagged,lof_flagged
+Coastal water,Water (total),1320,1320,mv_01,fitted,0.5,1.5,256,23
+Groundwater,Water (dissolved),7288,7288,mv_02,fitted,0.5,1.5,938,114
+Groundwater,Water (total),26224,20000,mv_03,fitted,0.5,1.5,2319,242
+Lake,Water (dissolved),383,383,mv_04,fitted,0.5,1.5,88,22
+Lake,Water (total),2768,2768,mv_05,fitted,0.5,1.5,441,45
+River,Water (dissolved),4086,4086,mv_06,fitted,0.5,1.5,905,74
+River,Water (total),35461,20000,mv_07,fitted,0.5,1.5,3431,187
+Transitional water,Water (total),521,521,mv_08,fitted,0.5,1.5,63,25

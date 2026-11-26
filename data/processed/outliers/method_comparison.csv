@@ -1,0 +1,6 @@
+method,grain,assessed,flagged,flagged_pct
+IQR,measurement,3069294,49113,1.6001399670412804
+Z-score,measurement,3069294,35409,1.1536529247442573
+Robust Z,measurement,3069294,88942,2.8977999500862417
+Isolation Forest,occasion,56366,8441,14.975339743817194
+LOF,occasion,56366,732,1.2986552176844197

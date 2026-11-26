@@ -1,0 +1,6 @@
+method,assessed_measurements,flagged_measurements,source_warned_assessed,source_warned_and_flagged,project_exclusion_assessed,project_exclusion_and_flagged,below_loq_and_flagged
+iqr_flag,3069294,49113,44249,17177,5152,5152,21001
+z_flag,3069294,35409,44249,12397,5152,3288,7758
+robust_z_flag,3069294,88942,44249,19226,5152,5152,29797
+if_flag,402315,60105,10754,2290,357,354,16251
+lof_flag,402315,5104,10754,263,357,37,952

@@ -1,0 +1,33 @@
+countryCode,observedPropertyDeterminandLabel,parameterWaterBodyCategory,procedureAnalysedMatrix,resultUom,n,stations,median,source_warning_fraction,censored_fraction
+AT,Electrical conductivity,Groundwater,Water (total),uS/cm,146,18,29.0,0.0,0.0
+BG,Electrical conductivity,Groundwater,Water (total),uS/cm,4,4,8.0,0.0,0.25
+BG,Electrical conductivity,River,Water (total),uS/cm,25,5,32.0,0.0,0.0
+BG,pH,Groundwater,Water (total),pH units,1,1,1.0,0.0,1.0
+BG,pH,River,Water (total),pH units,5,1,4.86,0.0,0.0
+DE,Electrical conductivity,Groundwater,Water (total),uS/cm,1243,265,21.9,0.0,0.0
+DE,pH,Groundwater,Water (total),pH units,132,37,4.7,0.0,0.0
+EL,Electrical conductivity,Groundwater,Water (dissolved),uS/cm,22,22,5.1899999999999995,0.0,0.0
+EL,Electrical conductivity,River,Water (dissolved),uS/cm,85,65,27.0,0.0,0.0
+EL,pH,Groundwater,Water (dissolved),pH units,5,5,4.25,0.0,0.0
+EL,pH,River,Water (dissolved),pH units,1,1,3.95000004768372,0.0,0.0
+HR,Electrical conductivity,Groundwater,Water (total),uS/cm,1,1,22.0,0.0,0.0
+HR,Electrical conductivity,Lake,Water (total),uS/cm,12,1,5.7,0.0,0.0
+HR,Electrical conductivity,River,Water (total),uS/cm,8,3,3.605,0.0,0.0
+HR,Electrical conductivity,Transitional water,Water (total),uS/cm,8,1,3.7,0.0,0.0
+IT,Electrical conductivity,Coastal water,Water (total),uS/cm,648,57,35.6,0.0,0.0015432098765432098
+IT,Electrical conductivity,Groundwater,Water (dissolved),uS/cm,427,89,3.0,0.0,0.00468384074941452
+IT,Electrical conductivity,Groundwater,Water (total),uS/cm,170,129,22.7,0.0,0.058823529411764705
+IT,Electrical conductivity,Lake,Water (dissolved),uS/cm,5,1,33.0,0.0,1.0
+IT,Electrical conductivity,Lake,Water (total),uS/cm,46,9,20.0,0.0,0.021739130434782608
+IT,Electrical conductivity,River,Water (dissolved),uS/cm,80,22,1.0,0.0,0.1
+IT,Electrical conductivity,River,Water (total),uS/cm,301,87,30.0,0.006644518272425249,0.013289036544850499
+IT,Electrical conductivity,Transitional water,Water (total),uS/cm,241,33,26.7125,0.0,0.0
+IT,pH,Coastal water,Water (total),pH units,2,2,0.003,1.0,0.0
+IT,pH,Groundwater,Water (dissolved),pH units,49,29,3.95,0.0,1.0
+IT,pH,Groundwater,Water (total),pH units,4526,1877,3.7,0.0002209456473707468,0.9944763588157314
+IT,pH,Lake,Water (dissolved),pH units,47,8,4.2,0.0,1.0
+IT,pH,Lake,Water (total),pH units,609,30,4.1,0.0,0.9983579638752053
+IT,pH,River,Water (dissolved),pH units,497,91,4.15,0.0,1.0
+IT,pH,River,Water (total),pH units,5635,665,4.05,0.0005323868677905945,0.9948535936113576
+IT,pH,Transitional water,Water (total),pH units,36,5,3.91,0.0,1.0
+MK,Electrical conductivity,River,Water (total),uS/cm,13,2,15.0,0.0,0.0
