@@ -1,0 +1,6 @@
+method,assessed,flagged,removed,kept_for_review
+iqr_flag,3069294,49113,5152,43961
+z_flag,3069294,35409,3288,32121
+robust_z_flag,3069294,88942,5152,83790
+if_flag,402315,60105,354,59751
+lof_flag,402315,5104,37,5067

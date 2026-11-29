@@ -1,0 +1,13 @@
+rule,matched_rows,action
+nonfinite_value,0,remove
+negative_concentration_or_conductivity,0,remove
+ph_outside_project_range,1119,remove
+temperature_outside_monitoring_envelope,3803,remove
+aqueous_concentration_above_1e6_mgL,230,remove
+review_oxygen_above_100_mgL,2460,keep_and_review
+review_conductivity_above_1e6_uScm,79,keep_and_review
+review_eea_outlier,44249,keep_and_review
+review_loq_metadata,331678,keep_and_review
+review_lower_reliability,354170,keep_and_review
+review_detector_positive,144551,keep_and_review
+review_detector_record_uncertain,47,keep_and_review
