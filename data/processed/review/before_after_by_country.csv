@@ -1,0 +1,532 @@
+countryCode,observedPropertyDeterminandLabel,parameterWaterBodyCategory,procedureAnalysedMatrix,resultUom,before,removed,after
+AL,Ammonium,Groundwater,Water (dissolved),mg/L as NH4,205,0,205
+AL,Ammonium,Groundwater,Water (total),mg/L as NH4,251,0,251
+AL,Ammonium,Lake,Water (total),mg/L as NH4,18,0,18
+AL,Ammonium,River,Water (total),mg/L as NH4,75,0,75
+AL,BOD5,Lake,Water (total),mg/L as O2,18,0,18
+AL,BOD5,River,Water (total),mg/L as O2,75,0,75
+AL,Chloride,Groundwater,Water (total),mg/L,80,0,80
+AL,Dissolved oxygen,Groundwater,Water (total),mg/L,214,0,214
+AL,Dissolved oxygen,Lake,Water (total),mg/L,18,0,18
+AL,Dissolved oxygen,River,Water (total),mg/L,75,0,75
+AL,Electrical conductivity,Groundwater,Water (total),uS/cm,80,0,80
+AL,Electrical conductivity,Lake,Water (total),uS/cm,18,0,18
+AL,Electrical conductivity,River,Water (total),uS/cm,75,0,75
+AL,Nitrate,Groundwater,Water (dissolved),mg/L as NO3,205,0,205
+AL,Nitrate,Groundwater,Water (total),mg/L as NO3,251,0,251
+AL,Nitrate,Lake,Water (dissolved),mg/L as NO3,18,0,18
+AL,Nitrate,River,Water (dissolved),mg/L as NO3,75,0,75
+AL,Nitrite,Groundwater,Water (dissolved),mg/L as NO2,205,0,205
+AL,Nitrite,Groundwater,Water (total),mg/L as NO2,251,0,251
+AL,Nitrite,Lake,Water (dissolved),mg/L as NO2,18,0,18
+AL,Nitrite,River,Water (dissolved),mg/L as NO2,75,0,75
+AL,Phosphate,Lake,Water (dissolved),mg/L as P,18,0,18
+AL,Phosphate,River,Water (dissolved),mg/L as P,75,0,75
+AL,Total phosphorus,Lake,Water (dissolved),mg/L as P,18,0,18
+AL,Total phosphorus,River,Water (dissolved),mg/L as P,75,0,75
+AL,Water temperature,Groundwater,Water (total),degC,80,0,80
+AL,Water temperature,Lake,Water (total),degC,18,0,18
+AL,Water temperature,River,Water (total),degC,66,0,66
+AL,pH,Groundwater,Water (total),pH units,285,0,285
+AL,pH,Lake,Water (total),pH units,18,0,18
+AL,pH,River,Water (total),pH units,72,0,72
+AT,Ammonium,Groundwater,Water (total),mg/L as NH4,51170,0,51170
+AT,Ammonium,Lake,Water (dissolved),mg/L as NH4,9125,0,9125
+AT,Ammonium,River,Water (dissolved),mg/L as NH4,4757,0,4757
+AT,BOD5,River,Water (dissolved),mg/L as O2,4675,0,4675
+AT,Chloride,Groundwater,Water (total),mg/L,44134,0,44134
+AT,Chloride,Lake,Water (dissolved),mg/L,9467,0,9467
+AT,Chloride,River,Water (dissolved),mg/L,4888,0,4888
+AT,Chloride,River,Water (total),mg/L,3376,0,3376
+AT,Dissolved oxygen,Groundwater,Water (total),mg/L,51879,0,51879
+AT,Dissolved oxygen,Lake,Water (total),mg/L,10232,0,10232
+AT,Dissolved oxygen,River,Water (total),mg/L,4976,0,4976
+AT,Electrical conductivity,Groundwater,Water (total),uS/cm,44346,0,44346
+AT,Electrical conductivity,Lake,Water (total),uS/cm,9736,0,9736
+AT,Electrical conductivity,River,Water (total),uS/cm,4981,0,4981
+AT,Nitrate,Groundwater,Water (total),mg/L as NO3,51941,0,51941
+AT,Nitrate,Lake,Water (dissolved),mg/L as NO3,9327,0,9327
+AT,Nitrate,River,Water (dissolved),mg/L as NO3,4895,0,4895
+AT,Nitrite,Groundwater,Water (total),mg/L as NO2,49786,0,49786
+AT,Nitrite,Lake,Water (dissolved),mg/L as NO2,8872,0,8872
+AT,Nitrite,River,Water (dissolved),mg/L as NO2,4743,0,4743
+AT,Phosphate,Groundwater,Water (total),mg/L as P,43541,0,43541
+AT,Phosphate,Lake,Water (dissolved),mg/L as P,8579,0,8579
+AT,Phosphate,River,Water (dissolved),mg/L as P,4601,0,4601
+AT,Total phosphorus,Lake,Water (dissolved),mg/L as P,6216,0,6216
+AT,Total phosphorus,Lake,Water (total),mg/L as P,9151,0,9151
+AT,Total phosphorus,River,Water (dissolved),mg/L as P,3396,0,3396
+AT,Total phosphorus,River,Water (total),mg/L as P,4875,0,4875
+AT,Water temperature,Lake,Water (total),degC,10312,0,10312
+AT,Water temperature,River,Water (total),degC,7651,0,7651
+AT,pH,Lake,Water (total),pH units,9720,0,9720
+AT,pH,River,Water (total),pH units,7576,0,7576
+BA,Ammonium,Groundwater,Water (total),mg/L as NH4,242,0,242
+BA,Chloride,Groundwater,Water (total),mg/L,15,0,15
+BA,Chloride,Lake,Water (total),mg/L,96,0,96
+BA,Chloride,River,Water (total),mg/L,530,0,530
+BA,Dissolved oxygen,Groundwater,Water (total),mg/L,71,0,71
+BA,Electrical conductivity,Groundwater,Water (total),uS/cm,176,0,176
+BA,Nitrate,Groundwater,Water (total),mg/L as NO3,242,0,242
+BA,Nitrite,Groundwater,Water (total),mg/L as NO2,184,0,184
+BA,Phosphate,Groundwater,Water (total),mg/L as P,105,0,105
+BA,Total nitrogen,Groundwater,Water (total),mg/L as N,71,0,71
+BA,Total phosphorus,Groundwater,Water (total),mg/L as P,45,0,45
+BA,Water temperature,Groundwater,Water (total),degC,176,0,176
+BA,Water temperature,Lake,Water (total),degC,96,0,96
+BA,Water temperature,River,Water (total),degC,271,0,271
+BA,pH,Groundwater,Water (total),pH units,176,0,176
+BA,pH,Lake,Water (total),pH units,96,0,96
+BA,pH,River,Water (total),pH units,259,0,259
+BG,Ammonium,Groundwater,Water (total),mg/L as NH4,7234,0,7234
+BG,Ammonium,Lake,Water (dissolved),mg/L as NH4,153,0,153
+BG,Ammonium,Lake,Water (total),mg/L as NH4,375,0,375
+BG,Ammonium,River,Water (dissolved),mg/L as NH4,857,0,857
+BG,Ammonium,River,Water (total),mg/L as NH4,2905,0,2905
+BG,Ammonium,Transitional water,Water (dissolved),mg/L as NH4,71,0,71
+BG,Ammonium,Transitional water,Water (total),mg/L as NH4,179,0,179
+BG,BOD5,Lake,Water (dissolved),mg/L as O2,40,0,40
+BG,BOD5,Lake,Water (total),mg/L as O2,484,0,484
+BG,BOD5,River,Water (total),mg/L as O2,3583,0,3583
+BG,BOD5,Transitional water,Water (dissolved),mg/L as O2,12,0,12
+BG,BOD5,Transitional water,Water (total),mg/L as O2,225,0,225
+BG,Chloride,Groundwater,Water (total),mg/L,6004,0,6004
+BG,Chloride,Lake,Water (dissolved),mg/L,54,0,54
+BG,Chloride,Lake,Water (total),mg/L,196,0,196
+BG,Chloride,River,Water (dissolved),mg/L,262,0,262
+BG,Chloride,River,Water (total),mg/L,586,0,586
+BG,Chloride,Transitional water,Water (dissolved),mg/L,25,0,25
+BG,Chloride,Transitional water,Water (total),mg/L,47,0,47
+BG,Dissolved oxygen,Groundwater,Water (total),mg/L,7816,0,7816
+BG,Dissolved oxygen,Lake,Water (total),mg/L,820,0,820
+BG,Dissolved oxygen,River,Water (dissolved),mg/L,319,0,319
+BG,Dissolved oxygen,River,Water (total),mg/L,3817,0,3817
+BG,Dissolved oxygen,Transitional water,Water (dissolved),mg/L,13,0,13
+BG,Dissolved oxygen,Transitional water,Water (total),mg/L,229,0,229
+BG,Electrical conductivity,Groundwater,Water (total),uS/cm,7580,0,7580
+BG,Electrical conductivity,Lake,Water (total),uS/cm,894,0,894
+BG,Electrical conductivity,River,Water (total),uS/cm,4924,0,4924
+BG,Electrical conductivity,Transitional water,Water (total),uS/cm,279,0,279
+BG,Nitrate,Groundwater,Water (total),mg/L as NO3,9442,0,9442
+BG,Nitrate,Lake,Water (dissolved),mg/L as NO3,202,0,202
+BG,Nitrate,Lake,Water (total),mg/L as NO3,428,0,428
+BG,Nitrate,River,Water (dissolved),mg/L as NO3,1162,0,1162
+BG,Nitrate,River,Water (total),mg/L as NO3,3275,0,3275
+BG,Nitrate,Transitional water,Water (dissolved),mg/L as NO3,71,0,71
+BG,Nitrate,Transitional water,Water (total),mg/L as NO3,179,0,179
+BG,Nitrite,Groundwater,Water (total),mg/L as NO2,5016,0,5016
+BG,Nitrite,Lake,Water (dissolved),mg/L as NO2,162,0,162
+BG,Nitrite,Lake,Water (total),mg/L as NO2,350,0,350
+BG,Nitrite,River,Water (dissolved),mg/L as NO2,859,0,859
+BG,Nitrite,River,Water (total),mg/L as NO2,2973,0,2973
+BG,Nitrite,Transitional water,Water (dissolved),mg/L as NO2,74,0,74
+BG,Nitrite,Transitional water,Water (total),mg/L as NO2,177,0,177
+BG,Phosphate,Groundwater,Water (total),mg/L as P,4859,0,4859
+BG,Phosphate,Lake,Water (dissolved),mg/L as P,79,0,79
+BG,Phosphate,Lake,Water (total),mg/L as P,447,0,447
+BG,Phosphate,River,Water (dissolved),mg/L as P,619,0,619
+BG,Phosphate,River,Water (total),mg/L as P,3058,0,3058
+BG,Phosphate,Transitional water,Water (dissolved),mg/L as P,42,0,42
+BG,Phosphate,Transitional water,Water (total),mg/L as P,199,0,199
+BG,Total nitrogen,Lake,Water (dissolved),mg/L as N,113,0,113
+BG,Total nitrogen,Lake,Water (total),mg/L as N,257,0,257
+BG,Total nitrogen,River,Water (dissolved),mg/L as N,910,0,910
+BG,Total nitrogen,River,Water (total),mg/L as N,1866,0,1866
+BG,Total nitrogen,Transitional water,Water (dissolved),mg/L as N,58,0,58
+BG,Total nitrogen,Transitional water,Water (total),mg/L as N,111,0,111
+BG,Total phosphorus,Lake,Water (dissolved),mg/L as P,116,0,116
+BG,Total phosphorus,Lake,Water (total),mg/L as P,353,0,353
+BG,Total phosphorus,River,Water (dissolved),mg/L as P,910,0,910
+BG,Total phosphorus,River,Water (total),mg/L as P,2192,0,2192
+BG,Total phosphorus,Transitional water,Water (dissolved),mg/L as P,63,0,63
+BG,Total phosphorus,Transitional water,Water (total),mg/L as P,151,0,151
+BG,Water temperature,Groundwater,Water (total),degC,6855,0,6855
+BG,Water temperature,Lake,Water (total),degC,1059,0,1059
+BG,Water temperature,River,Water (total),degC,5276,1,5275
+BG,Water temperature,Transitional water,Water (total),degC,300,0,300
+BG,pH,Groundwater,Water (total),pH units,7529,0,7529
+BG,pH,Lake,Water (total),pH units,1144,0,1144
+BG,pH,River,Water (total),pH units,5496,0,5496
+BG,pH,Transitional water,Water (total),pH units,355,0,355
+DE,Ammonium,Groundwater,Water (dissolved),mg/L as NH4,1317,0,1317
+DE,Ammonium,Groundwater,Water (total),mg/L as NH4,9994,0,9994
+DE,Ammonium,Lake,Water (dissolved),mg/L as NH4,217,0,217
+DE,Ammonium,Lake,Water (total),mg/L as NH4,158,0,158
+DE,Ammonium,River,Water (total),mg/L as NH4,11720,0,11720
+DE,Ammonium,Transitional water,Water (total),mg/L as NH4,184,0,184
+DE,BOD5,Lake,Water (total),mg/L as O2,59,0,59
+DE,BOD5,River,Water (total),mg/L as O2,8954,0,8954
+DE,BOD5,Transitional water,Water (total),mg/L as O2,178,0,178
+DE,Chloride,Groundwater,Water (dissolved),mg/L,2989,0,2989
+DE,Chloride,Groundwater,Water (total),mg/L,6950,0,6950
+DE,Chloride,Lake,Water (dissolved),mg/L,159,0,159
+DE,Chloride,Lake,Water (total),mg/L,131,0,131
+DE,Dissolved oxygen,Groundwater,Water (total),mg/L,9615,0,9615
+DE,Dissolved oxygen,Lake,Water (total),mg/L,317,0,317
+DE,Dissolved oxygen,River,Water (total),mg/L,24969,0,24969
+DE,Dissolved oxygen,Transitional water,Water (total),mg/L,351,0,351
+DE,Electrical conductivity,Groundwater,Water (total),uS/cm,4635,0,4635
+DE,Nitrate,Groundwater,Water (dissolved),mg/L as NO3,1305,0,1305
+DE,Nitrate,Groundwater,Water (total),mg/L as NO3,13154,0,13154
+DE,Nitrate,Lake,Water (dissolved),mg/L as NO3,237,0,237
+DE,Nitrate,Lake,Water (total),mg/L as NO3,190,0,190
+DE,Nitrate,River,Water (total),mg/L as NO3,15099,0,15099
+DE,Nitrate,Transitional water,Water (total),mg/L as NO3,211,0,211
+DE,Nitrite,Groundwater,Water (dissolved),mg/L as NO2,296,0,296
+DE,Nitrite,Groundwater,Water (total),mg/L as NO2,8964,0,8964
+DE,Nitrite,Lake,Water (dissolved),mg/L as NO2,127,0,127
+DE,Nitrite,Lake,Water (total),mg/L as NO2,18,0,18
+DE,Phosphate,Groundwater,Water (dissolved),mg/L as P,510,0,510
+DE,Phosphate,Groundwater,Water (total),mg/L as P,2929,0,2929
+DE,Phosphate,Lake,Water (dissolved),mg/L as P,255,0,255
+DE,Phosphate,Lake,Water (total),mg/L as P,55,0,55
+DE,Phosphate,River,Water (dissolved),mg/L as P,2082,0,2082
+DE,Phosphate,Transitional water,Water (dissolved),mg/L as P,70,0,70
+DE,Total nitrogen,Groundwater,Water (total),mg/L as N,97,0,97
+DE,Total nitrogen,Lake,Water (total),mg/L as N,442,0,442
+DE,Total nitrogen,River,Water (total),mg/L as N,13128,0,13128
+DE,Total nitrogen,Transitional water,Water (total),mg/L as N,353,0,353
+DE,Total phosphorus,Groundwater,Water (total),mg/L as P,841,0,841
+DE,Total phosphorus,Lake,Water (dissolved),mg/L as P,22,0,22
+DE,Total phosphorus,Lake,Water (total),mg/L as P,533,0,533
+DE,Total phosphorus,River,Water (total),mg/L as P,16232,0,16232
+DE,Total phosphorus,Transitional water,Water (total),mg/L as P,352,0,352
+DE,Water temperature,Groundwater,Water (total),degC,3222,0,3222
+DE,Water temperature,Lake,Water (total),degC,104,0,104
+DE,Water temperature,River,Water (total),degC,19658,0,19658
+DE,Water temperature,Transitional water,Water (total),degC,212,0,212
+DE,pH,Groundwater,Water (total),pH units,3249,0,3249
+DE,pH,Lake,Water (total),pH units,104,0,104
+DE,pH,River,Water (dissolved),pH units,480,0,480
+DE,pH,River,Water (total),pH units,19073,0,19073
+DE,pH,Transitional water,Water (total),pH units,211,0,211
+EL,Ammonium,Coastal water,Water (dissolved),mg/L as NH4,810,0,810
+EL,Ammonium,Groundwater,Water (dissolved),mg/L as NH4,8569,0,8569
+EL,Ammonium,Groundwater,Water (total),mg/L as NH4,6973,0,6973
+EL,Ammonium,Lake,Water (dissolved),mg/L as NH4,318,0,318
+EL,Ammonium,River,Water (dissolved),mg/L as NH4,2827,0,2827
+EL,Ammonium,Transitional water,Water (dissolved),mg/L as NH4,102,0,102
+EL,BOD5,Lake,Water (dissolved),mg/L as O2,5,0,5
+EL,BOD5,River,Water (dissolved),mg/L as O2,1314,0,1314
+EL,Chloride,Groundwater,Water (dissolved),mg/L,14241,0,14241
+EL,Chloride,Groundwater,Water (total),mg/L,5942,0,5942
+EL,Dissolved oxygen,Coastal water,Water (dissolved),mg/L,826,0,826
+EL,Dissolved oxygen,Groundwater,Water (dissolved),mg/L,16550,0,16550
+EL,Dissolved oxygen,Groundwater,Water (total),mg/L,711,0,711
+EL,Dissolved oxygen,Lake,Water (dissolved),mg/L,1420,0,1420
+EL,Dissolved oxygen,River,Water (dissolved),mg/L,2767,0,2767
+EL,Dissolved oxygen,Transitional water,Water (dissolved),mg/L,104,0,104
+EL,Electrical conductivity,Groundwater,Water (dissolved),uS/cm,19256,0,19256
+EL,Electrical conductivity,Groundwater,Water (total),uS/cm,5825,0,5825
+EL,Electrical conductivity,Lake,Water (dissolved),uS/cm,1430,0,1430
+EL,Electrical conductivity,River,Water (dissolved),uS/cm,2849,0,2849
+EL,Nitrate,Groundwater,Water (dissolved),mg/L as NO3,13670,0,13670
+EL,Nitrate,Groundwater,Water (total),mg/L as NO3,6825,0,6825
+EL,Nitrate,Lake,Water (dissolved),mg/L as NO3,586,0,586
+EL,Nitrate,River,Water (dissolved),mg/L as NO3,2843,0,2843
+EL,Nitrite,Coastal water,Water (dissolved),mg/L as NO2,635,0,635
+EL,Nitrite,Groundwater,Water (dissolved),mg/L as NO2,9835,0,9835
+EL,Nitrite,Groundwater,Water (total),mg/L as NO2,6999,0,6999
+EL,Nitrite,River,Water (dissolved),mg/L as NO2,2774,0,2774
+EL,Nitrite,Transitional water,Water (dissolved),mg/L as NO2,89,0,89
+EL,Phosphate,Coastal water,Water (dissolved),mg/L as P,439,0,439
+EL,Phosphate,Lake,Water (dissolved),mg/L as P,313,0,313
+EL,Phosphate,River,Water (dissolved),mg/L as P,2822,0,2822
+EL,Phosphate,Transitional water,Water (dissolved),mg/L as P,95,0,95
+EL,Total nitrogen,Coastal water,Water (dissolved),mg/L as N,896,0,896
+EL,Total nitrogen,Transitional water,Water (dissolved),mg/L as N,125,0,125
+EL,Total phosphorus,Coastal water,Water (dissolved),mg/L as P,829,0,829
+EL,Total phosphorus,Lake,Water (dissolved),mg/L as P,487,0,487
+EL,Total phosphorus,River,Water (dissolved),mg/L as P,1205,0,1205
+EL,Total phosphorus,Transitional water,Water (dissolved),mg/L as P,104,0,104
+EL,Water temperature,Coastal water,Water (dissolved),degC,822,0,822
+EL,Water temperature,Groundwater,Water (dissolved),degC,19246,0,19246
+EL,Water temperature,Groundwater,Water (total),degC,8459,0,8459
+EL,Water temperature,Lake,Water (dissolved),degC,1419,0,1419
+EL,Water temperature,River,Water (dissolved),degC,2849,0,2849
+EL,Water temperature,Transitional water,Water (dissolved),degC,104,0,104
+EL,pH,Groundwater,Water (dissolved),pH units,18982,0,18982
+EL,pH,Groundwater,Water (total),pH units,6013,0,6013
+EL,pH,Lake,Water (dissolved),pH units,1035,0,1035
+EL,pH,River,Water (dissolved),pH units,2808,0,2808
+HR,Ammonium,Coastal water,Water (total),mg/L as NH4,91,0,91
+HR,Ammonium,Groundwater,Water (dissolved),mg/L as NH4,2918,0,2918
+HR,Ammonium,Groundwater,Water (total),mg/L as NH4,705,0,705
+HR,Ammonium,Lake,Water (dissolved),mg/L as NH4,1012,0,1012
+HR,Ammonium,River,Water (dissolved),mg/L as NH4,4481,0,4481
+HR,Ammonium,Transitional water,Water (dissolved),mg/L as NH4,250,0,250
+HR,Ammonium,Transitional water,Water (total),mg/L as NH4,2,0,2
+HR,BOD5,Groundwater,Water (dissolved),mg/L as O2,428,0,428
+HR,BOD5,Groundwater,Water (total),mg/L as O2,1,0,1
+HR,BOD5,Lake,Water (dissolved),mg/L as O2,935,0,935
+HR,BOD5,Lake,Water (total),mg/L as O2,99,0,99
+HR,BOD5,River,Water (dissolved),mg/L as O2,4150,0,4150
+HR,BOD5,River,Water (total),mg/L as O2,468,0,468
+HR,BOD5,Transitional water,Water (dissolved),mg/L as O2,220,0,220
+HR,BOD5,Transitional water,Water (total),mg/L as O2,37,0,37
+HR,Chloride,Groundwater,Water (dissolved),mg/L,2684,0,2684
+HR,Chloride,Groundwater,Water (total),mg/L,670,0,670
+HR,Chloride,Lake,Water (dissolved),mg/L,712,0,712
+HR,Chloride,Lake,Water (total),mg/L,140,0,140
+HR,Chloride,River,Water (dissolved),mg/L,4332,0,4332
+HR,Chloride,River,Water (total),mg/L,1235,0,1235
+HR,Chloride,Transitional water,Water (dissolved),mg/L,256,0,256
+HR,Chloride,Transitional water,Water (total),mg/L,89,0,89
+HR,Dissolved oxygen,Coastal water,Water (total),mg/L,91,0,91
+HR,Dissolved oxygen,Groundwater,Water (dissolved),mg/L,2676,0,2676
+HR,Dissolved oxygen,Groundwater,Water (total),mg/L,1023,0,1023
+HR,Dissolved oxygen,Lake,Water (dissolved),mg/L,936,0,936
+HR,Dissolved oxygen,Lake,Water (total),mg/L,99,0,99
+HR,Dissolved oxygen,River,Water (dissolved),mg/L,4159,0,4159
+HR,Dissolved oxygen,River,Water (total),mg/L,468,0,468
+HR,Dissolved oxygen,Transitional water,Water (dissolved),mg/L,221,0,221
+HR,Dissolved oxygen,Transitional water,Water (total),mg/L,37,0,37
+HR,Electrical conductivity,Groundwater,Water (total),uS/cm,3407,0,3407
+HR,Electrical conductivity,Lake,Water (total),uS/cm,1036,0,1036
+HR,Electrical conductivity,River,Water (total),uS/cm,4628,0,4628
+HR,Electrical conductivity,Transitional water,Water (total),uS/cm,258,0,258
+HR,Nitrate,Coastal water,Water (total),mg/L as NO3,91,0,91
+HR,Nitrate,Groundwater,Water (dissolved),mg/L as NO3,2926,0,2926
+HR,Nitrate,Groundwater,Water (total),mg/L as NO3,704,0,704
+HR,Nitrate,Lake,Water (dissolved),mg/L as NO3,1014,0,1014
+HR,Nitrate,River,Water (dissolved),mg/L as NO3,4575,0,4575
+HR,Nitrate,Transitional water,Water (dissolved),mg/L as NO3,251,0,251
+HR,Nitrate,Transitional water,Water (total),mg/L as NO3,2,0,2
+HR,Nitrite,Coastal water,Water (total),mg/L as NO2,91,0,91
+HR,Nitrite,Groundwater,Water (dissolved),mg/L as NO2,2917,0,2917
+HR,Nitrite,Groundwater,Water (total),mg/L as NO2,704,0,704
+HR,Nitrite,Lake,Water (dissolved),mg/L as NO2,1012,0,1012
+HR,Nitrite,River,Water (dissolved),mg/L as NO2,4479,0,4479
+HR,Nitrite,Transitional water,Water (dissolved),mg/L as NO2,250,0,250
+HR,Nitrite,Transitional water,Water (total),mg/L as NO2,2,0,2
+HR,Phosphate,Coastal water,Water (total),mg/L as P,91,0,91
+HR,Phosphate,Groundwater,Water (dissolved),mg/L as P,2308,0,2308
+HR,Phosphate,Groundwater,Water (total),mg/L as P,704,0,704
+HR,Phosphate,Lake,Water (dissolved),mg/L as P,859,0,859
+HR,Phosphate,River,Water (dissolved),mg/L as P,3689,0,3689
+HR,Phosphate,Transitional water,Water (dissolved),mg/L as P,217,0,217
+HR,Total nitrogen,Coastal water,Water (total),mg/L as N,91,0,91
+HR,Total nitrogen,Groundwater,Water (dissolved),mg/L as N,5,0,5
+HR,Total nitrogen,Groundwater,Water (total),mg/L as N,3170,0,3170
+HR,Total nitrogen,Lake,Water (total),mg/L as N,1023,0,1023
+HR,Total nitrogen,River,Water (total),mg/L as N,4593,0,4593
+HR,Total nitrogen,Transitional water,Water (total),mg/L as N,254,0,254
+HR,Total phosphorus,Coastal water,Water (total),mg/L as P,91,0,91
+HR,Total phosphorus,Groundwater,Water (total),mg/L as P,2792,0,2792
+HR,Total phosphorus,Lake,Water (total),mg/L as P,980,0,980
+HR,Total phosphorus,River,Water (total),mg/L as P,4423,0,4423
+HR,Total phosphorus,Transitional water,Water (total),mg/L as P,252,0,252
+HR,Water temperature,Coastal water,Water (total),degC,135,0,135
+HR,Water temperature,Groundwater,Water (total),degC,3333,1,3332
+HR,Water temperature,Lake,Water (total),degC,1164,0,1164
+HR,Water temperature,River,Water (total),degC,5990,1,5989
+HR,Water temperature,Transitional water,Water (total),degC,409,0,409
+HR,pH,Coastal water,Water (total),pH units,198,0,198
+HR,pH,Groundwater,Water (total),pH units,3415,2,3413
+HR,pH,Lake,Water (total),pH units,1176,0,1176
+HR,pH,River,Water (total),pH units,6009,0,6009
+HR,pH,Transitional water,Water (total),pH units,393,0,393
+IT,Ammonium,Coastal water,Water (dissolved),mg/L as NH4,9944,0,9944
+IT,Ammonium,Coastal water,Water (total),mg/L as NH4,10975,0,10975
+IT,Ammonium,Groundwater,Water (dissolved),mg/L as NH4,6604,0,6604
+IT,Ammonium,Groundwater,Water (total),mg/L as NH4,43750,0,43750
+IT,Ammonium,Lake,Water (dissolved),mg/L as NH4,2743,0,2743
+IT,Ammonium,Lake,Water (total),mg/L as NH4,11061,1,11060
+IT,Ammonium,River,Suspended particulate matter,mg/L as NH4,1,0,1
+IT,Ammonium,River,Water (dissolved),mg/L as NH4,10583,0,10583
+IT,Ammonium,River,Water (total),mg/L as NH4,49036,6,49030
+IT,Ammonium,Transitional water,Water (dissolved),mg/L as NH4,5135,0,5135
+IT,Ammonium,Transitional water,Water (total),mg/L as NH4,1958,2,1956
+IT,BOD5,Coastal water,Water (total),mg/L as O2,1,0,1
+IT,BOD5,Groundwater,Water (dissolved),mg/L as O2,10,0,10
+IT,BOD5,Groundwater,Water (total),mg/L as O2,36,0,36
+IT,BOD5,Lake,Water (dissolved),mg/L as O2,53,0,53
+IT,BOD5,Lake,Water (total),mg/L as O2,1874,0,1874
+IT,BOD5,River,Water (dissolved),mg/L as O2,2476,0,2476
+IT,BOD5,River,Water (total),mg/L as O2,65896,0,65896
+IT,BOD5,Transitional water,Water (total),mg/L as O2,195,0,195
+IT,Chloride,Groundwater,Water (dissolved),mg/L,8901,0,8901
+IT,Chloride,Groundwater,Water (total),mg/L,35671,0,35671
+IT,Chloride,Lake,Water (dissolved),mg/L,1089,0,1089
+IT,Chloride,Lake,Water (total),mg/L,8024,0,8024
+IT,Chloride,River,Water (dissolved),mg/L,5669,0,5669
+IT,Chloride,River,Water (total),mg/L,68774,0,68774
+IT,Chloride,Transitional water,Water (total),mg/L,35,0,35
+IT,Dissolved oxygen,Coastal water,Water (dissolved),mg/L,232,0,232
+IT,Dissolved oxygen,Coastal water,Water (total),mg/L,32266,0,32266
+IT,Dissolved oxygen,Groundwater,Water (dissolved),mg/L,972,0,972
+IT,Dissolved oxygen,Groundwater,Water (total),mg/L,39319,0,39319
+IT,Dissolved oxygen,Lake,Water (dissolved),mg/L,889,0,889
+IT,Dissolved oxygen,Lake,Water (total),mg/L,21531,0,21531
+IT,Dissolved oxygen,River,Suspended particulate matter,mg/L,40,0,40
+IT,Dissolved oxygen,River,Water (dissolved),mg/L,3675,0,3675
+IT,Dissolved oxygen,River,Water (total),mg/L,77546,0,77546
+IT,Dissolved oxygen,Transitional water,Water (dissolved),mg/L,58,0,58
+IT,Dissolved oxygen,Transitional water,Water (total),mg/L,6227,0,6227
+IT,Electrical conductivity,Coastal water,Water (total),uS/cm,17943,0,17943
+IT,Electrical conductivity,Groundwater,Water (dissolved),uS/cm,1938,0,1938
+IT,Electrical conductivity,Groundwater,Water (total),uS/cm,56097,0,56097
+IT,Electrical conductivity,Lake,Water (dissolved),uS/cm,913,0,913
+IT,Electrical conductivity,Lake,Water (total),uS/cm,21845,0,21845
+IT,Electrical conductivity,River,Suspended particulate matter,uS/cm,40,0,40
+IT,Electrical conductivity,River,Water (dissolved),uS/cm,3160,0,3160
+IT,Electrical conductivity,River,Water (total),uS/cm,74887,0,74887
+IT,Electrical conductivity,Transitional water,Water (total),uS/cm,3175,0,3175
+IT,Nitrate,Coastal water,Water (dissolved),mg/L as NO3,10334,0,10334
+IT,Nitrate,Coastal water,Water (total),mg/L as NO3,10919,4,10915
+IT,Nitrate,Groundwater,Water (dissolved),mg/L as NO3,10516,0,10516
+IT,Nitrate,Groundwater,Water (total),mg/L as NO3,49421,165,49256
+IT,Nitrate,Lake,Water (dissolved),mg/L as NO3,4309,0,4309
+IT,Nitrate,Lake,Water (total),mg/L as NO3,10667,13,10654
+IT,Nitrate,River,Suspended particulate matter,mg/L as NO3,1,0,1
+IT,Nitrate,River,Water (dissolved),mg/L as NO3,13527,0,13527
+IT,Nitrate,River,Water (total),mg/L as NO3,54283,38,54245
+IT,Nitrate,Transitional water,Water (dissolved),mg/L as NO3,5263,0,5263
+IT,Nitrate,Transitional water,Water (total),mg/L as NO3,1834,0,1834
+IT,Nitrite,Coastal water,Water (dissolved),mg/L as NO2,9845,0,9845
+IT,Nitrite,Coastal water,Water (total),mg/L as NO2,10870,0,10870
+IT,Nitrite,Groundwater,Water (dissolved),mg/L as NO2,7267,0,7267
+IT,Nitrite,Groundwater,Water (total),mg/L as NO2,37312,1,37311
+IT,Nitrite,Lake,Water (dissolved),mg/L as NO2,2718,0,2718
+IT,Nitrite,Lake,Water (total),mg/L as NO2,8428,0,8428
+IT,Nitrite,River,Water (dissolved),mg/L as NO2,8638,0,8638
+IT,Nitrite,River,Water (total),mg/L as NO2,40781,0,40781
+IT,Nitrite,Transitional water,Water (dissolved),mg/L as NO2,5167,0,5167
+IT,Nitrite,Transitional water,Water (total),mg/L as NO2,1895,0,1895
+IT,Phosphate,Coastal water,Water (dissolved),mg/L as P,9433,0,9433
+IT,Phosphate,Coastal water,Water (total),mg/L as P,10904,0,10904
+IT,Phosphate,Groundwater,Water (dissolved),mg/L as P,6301,0,6301
+IT,Phosphate,Groundwater,Water (total),mg/L as P,25401,0,25401
+IT,Phosphate,Lake,Water (dissolved),mg/L as P,3846,0,3846
+IT,Phosphate,Lake,Water (total),mg/L as P,8397,0,8397
+IT,Phosphate,River,Water (dissolved),mg/L as P,10655,0,10655
+IT,Phosphate,River,Water (total),mg/L as P,39119,0,39119
+IT,Phosphate,Transitional water,Water (dissolved),mg/L as P,4662,0,4662
+IT,Phosphate,Transitional water,Water (total),mg/L as P,2345,0,2345
+IT,Total nitrogen,Coastal water,Water (dissolved),mg/L as N,1439,0,1439
+IT,Total nitrogen,Coastal water,Water (total),mg/L as N,19921,0,19921
+IT,Total nitrogen,Groundwater,Water (dissolved),mg/L as N,10,0,10
+IT,Total nitrogen,Groundwater,Water (total),mg/L as N,3586,0,3586
+IT,Total nitrogen,Lake,Water (dissolved),mg/L as N,360,0,360
+IT,Total nitrogen,Lake,Water (total),mg/L as N,13363,0,13363
+IT,Total nitrogen,River,Water (dissolved),mg/L as N,2460,0,2460
+IT,Total nitrogen,River,Water (total),mg/L as N,57692,0,57692
+IT,Total nitrogen,Transitional water,Water (dissolved),mg/L as N,921,0,921
+IT,Total nitrogen,Transitional water,Water (total),mg/L as N,3267,0,3267
+IT,Total phosphorus,Coastal water,Water (dissolved),mg/L as P,1273,0,1273
+IT,Total phosphorus,Coastal water,Water (total),mg/L as P,19830,0,19830
+IT,Total phosphorus,Groundwater,Water (dissolved),mg/L as P,22,0,22
+IT,Total phosphorus,Groundwater,Water (total),mg/L as P,4246,0,4246
+IT,Total phosphorus,Lake,Water (dissolved),mg/L as P,1563,0,1563
+IT,Total phosphorus,Lake,Water (total),mg/L as P,13706,0,13706
+IT,Total phosphorus,River,Suspended particulate matter,mg/L as P,40,0,40
+IT,Total phosphorus,River,Water (dissolved),mg/L as P,5848,0,5848
+IT,Total phosphorus,River,Water (total),mg/L as P,62601,0,62601
+IT,Total phosphorus,Transitional water,Water (dissolved),mg/L as P,386,0,386
+IT,Total phosphorus,Transitional water,Water (total),mg/L as P,3829,0,3829
+IT,Water temperature,Coastal water,Water (dissolved),degC,20,0,20
+IT,Water temperature,Coastal water,Water (total),degC,41111,29,41082
+IT,Water temperature,Groundwater,Water (dissolved),degC,978,12,966
+IT,Water temperature,Groundwater,Water (total),degC,40540,2238,38302
+IT,Water temperature,Lake,Water (dissolved),degC,925,0,925
+IT,Water temperature,Lake,Water (total),degC,22955,274,22681
+IT,Water temperature,River,Suspended particulate matter,degC,40,0,40
+IT,Water temperature,River,Water (dissolved),degC,3814,0,3814
+IT,Water temperature,River,Water (total),degC,91074,1240,89834
+IT,Water temperature,Transitional water,Water (dissolved),degC,17,0,17
+IT,Water temperature,Transitional water,Water (total),degC,7866,7,7859
+IT,pH,Coastal water,Water (dissolved),pH units,7,0,7
+IT,pH,Coastal water,Water (total),pH units,40890,33,40857
+IT,pH,Groundwater,Water (dissolved),pH units,967,0,967
+IT,pH,Groundwater,Water (total),pH units,55082,276,54806
+IT,pH,Lake,Water (dissolved),pH units,898,0,898
+IT,pH,Lake,Water (total),pH units,24257,124,24133
+IT,pH,River,Suspended particulate matter,pH units,40,0,40
+IT,pH,River,Water (dissolved),pH units,3271,1,3270
+IT,pH,River,Water (total),pH units,99695,681,99014
+IT,pH,Transitional water,Water (total),pH units,7763,2,7761
+MK,Ammonium,Groundwater,Water (total),mg/L as NH4,1,0,1
+MK,Ammonium,River,Water (dissolved),mg/L as NH4,2089,0,2089
+MK,BOD5,Lake,Water (total),mg/L as O2,4,0,4
+MK,BOD5,River,Water (dissolved),mg/L as O2,1233,0,1233
+MK,BOD5,River,Water (total),mg/L as O2,789,0,789
+MK,Chloride,River,Water (dissolved),mg/L,2104,0,2104
+MK,Chloride,River,Water (total),mg/L,849,0,849
+MK,Dissolved oxygen,Groundwater,Water (total),mg/L,15,0,15
+MK,Dissolved oxygen,Lake,Water (total),mg/L,4,0,4
+MK,Dissolved oxygen,River,Water (dissolved),mg/L,1309,0,1309
+MK,Dissolved oxygen,River,Water (total),mg/L,790,0,790
+MK,Electrical conductivity,River,Water (total),uS/cm,564,0,564
+MK,Nitrate,Groundwater,Water (total),mg/L as NO3,51,0,51
+MK,Nitrate,River,Water (dissolved),mg/L as NO3,2092,0,2092
+MK,Nitrite,Groundwater,Water (total),mg/L as NO2,23,0,23
+MK,Nitrite,River,Water (dissolved),mg/L as NO2,2087,0,2087
+MK,Phosphate,River,Water (dissolved),mg/L as P,2088,0,2088
+MK,Total phosphorus,Lake,Water (dissolved),mg/L as P,4,0,4
+MK,Total phosphorus,Lake,Water (total),mg/L as P,4,0,4
+MK,Water temperature,Lake,Water (total),degC,35,0,35
+MK,Water temperature,River,Water (total),degC,1412,0,1412
+MK,pH,Lake,Water (total),pH units,35,0,35
+MK,pH,River,Water (total),pH units,1413,0,1413
+RS,Ammonium,Groundwater,Water (dissolved),mg/L as NH4,621,0,621
+RS,Ammonium,Groundwater,Water (total),mg/L as NH4,680,0,680
+RS,Ammonium,Lake,Water (dissolved),mg/L as NH4,690,0,690
+RS,Ammonium,River,Water (dissolved),mg/L as NH4,6273,0,6273
+RS,BOD5,Lake,Water (total),mg/L as O2,680,0,680
+RS,BOD5,River,Water (total),mg/L as O2,6166,0,6166
+RS,Chloride,Groundwater,Water (dissolved),mg/L,621,0,621
+RS,Chloride,Groundwater,Water (total),mg/L,310,0,310
+RS,Chloride,Lake,Water (dissolved),mg/L,547,0,547
+RS,Chloride,Lake,Water (total),mg/L,345,0,345
+RS,Chloride,River,Water (dissolved),mg/L,4874,0,4874
+RS,Chloride,River,Water (total),mg/L,2870,0,2870
+RS,Dissolved oxygen,Groundwater,Water (total),mg/L,410,0,410
+RS,Dissolved oxygen,Lake,Water (total),mg/L,549,0,549
+RS,Dissolved oxygen,River,Water (total),mg/L,4876,0,4876
+RS,Electrical conductivity,Groundwater,Water (total),uS/cm,1068,0,1068
+RS,Electrical conductivity,Lake,Water (total),uS/cm,549,0,549
+RS,Electrical conductivity,River,Water (total),uS/cm,4878,0,4878
+RS,Nitrate,Groundwater,Water (dissolved),mg/L as NO3,621,0,621
+RS,Nitrate,Groundwater,Water (total),mg/L as NO3,680,0,680
+RS,Nitrate,Lake,Water (dissolved),mg/L as NO3,691,0,691
+RS,Nitrate,River,Water (dissolved),mg/L as NO3,6268,0,6268
+RS,Nitrite,Groundwater,Water (dissolved),mg/L as NO2,621,0,621
+RS,Nitrite,Groundwater,Water (total),mg/L as NO2,681,0,681
+RS,Phosphate,Groundwater,Water (dissolved),mg/L as P,617,0,617
+RS,Phosphate,Groundwater,Water (total),mg/L as P,309,0,309
+RS,Phosphate,Lake,Water (dissolved),mg/L as P,690,0,690
+RS,Phosphate,River,Water (dissolved),mg/L as P,6274,0,6274
+RS,Total nitrogen,Groundwater,Water (total),mg/L as N,248,0,248
+RS,Total nitrogen,Lake,Water (total),mg/L as N,485,0,485
+RS,Total nitrogen,River,Water (total),mg/L as N,4704,0,4704
+RS,Total phosphorus,Groundwater,Water (total),mg/L as P,899,0,899
+RS,Total phosphorus,Lake,Water (total),mg/L as P,519,0,519
+RS,Total phosphorus,River,Water (total),mg/L as P,4827,0,4827
+RS,Water temperature,Groundwater,Water (total),degC,780,0,780
+RS,Water temperature,Lake,Water (total),degC,894,0,894
+RS,Water temperature,River,Water (total),degC,7859,0,7859
+RS,pH,Groundwater,Water (total),pH units,916,0,916
+RS,pH,Lake,Water (total),pH units,894,0,894
+RS,pH,River,Water (total),pH units,7708,0,7708
+XK,Ammonium,Groundwater,Water (total),mg/L as NH4,40,0,40
+XK,Ammonium,Lake,Water (dissolved),mg/L as NH4,26,0,26
+XK,Ammonium,River,Water (dissolved),mg/L as NH4,2921,0,2921
+XK,BOD5,River,Water (dissolved),mg/L as O2,2055,0,2055
+XK,BOD5,River,Water (total),mg/L as O2,2297,0,2297
+XK,Chloride,Lake,Water (total),mg/L,26,0,26
+XK,Dissolved oxygen,Groundwater,Water (total),mg/L,16,0,16
+XK,Electrical conductivity,Groundwater,Water (total),uS/cm,39,0,39
+XK,Nitrate,Groundwater,Water (total),mg/L as NO3,40,0,40
+XK,Nitrate,Lake,Water (dissolved),mg/L as NO3,29,0,29
+XK,Nitrate,River,Water (dissolved),mg/L as NO3,4366,0,4366
+XK,Nitrite,Groundwater,Water (total),mg/L as NO2,40,0,40
+XK,Total phosphorus,Lake,Water (dissolved),mg/L as P,11,0,11
+XK,Total phosphorus,Lake,Water (total),mg/L as P,5,0,5
+XK,Total phosphorus,River,Water (dissolved),mg/L as P,2181,0,2181
+XK,Total phosphorus,River,Water (total),mg/L as P,1657,0,1657
+XK,Water temperature,Groundwater,Water (total),degC,39,0,39
+XK,Water temperature,Lake,Water (total),degC,18,0,18
+XK,Water temperature,River,Water (total),degC,76,0,76
+XK,pH,Groundwater,Water (total),pH units,39,0,39
+XK,pH,Lake,Water (total),pH units,28,0,28
+XK,pH,River,Water (total),pH units,162,0,162
