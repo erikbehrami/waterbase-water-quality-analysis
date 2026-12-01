@@ -1,0 +1,115 @@
+parameter,observed_site_years,coverage_fraction,water_category,matrix,total_site_years
+Ammonium,1266,0.9301983835415136,Coastal water,Water (dissolved),1361
+Dissolved oxygen,147,0.1080088170462895,Coastal water,Water (dissolved),1361
+Nitrate,1239,0.9103600293901543,Coastal water,Water (dissolved),1361
+Nitrite,1273,0.9353416605437178,Coastal water,Water (dissolved),1361
+Phosphate,1228,0.9022777369581191,Coastal water,Water (dissolved),1361
+Total nitrogen,369,0.27112417340191036,Coastal water,Water (dissolved),1361
+Total phosphorus,369,0.27112417340191036,Coastal water,Water (dissolved),1361
+Water temperature,124,0.09110947832476121,Coastal water,Water (dissolved),1361
+pH,7,0.005143277002204262,Coastal water,Water (dissolved),1361
+Ammonium,1751,0.5485588972431078,Coastal water,Water (total),3192
+BOD5,1,0.0003132832080200501,Coastal water,Water (total),3192
+Dissolved oxygen,1824,0.5714285714285714,Coastal water,Water (total),3192
+Electrical conductivity,695,0.21773182957393483,Coastal water,Water (total),3192
+Nitrate,1696,0.531328320802005,Coastal water,Water (total),3192
+Nitrite,1743,0.5460526315789473,Coastal water,Water (total),3192
+Phosphate,1767,0.5535714285714286,Coastal water,Water (total),3192
+Total nitrogen,2633,0.824874686716792,Coastal water,Water (total),3192
+Total phosphorus,2669,0.8361528822055138,Coastal water,Water (total),3192
+Water temperature,2757,0.8637218045112782,Coastal water,Water (total),3192
+pH,2855,0.8944235588972431,Coastal water,Water (total),3192
+Ammonium,9158,0.539849092195237,Groundwater,Water (dissolved),16964
+BOD5,78,0.004597972176373497,Groundwater,Water (dissolved),16964
+Chloride,13711,0.8082409809007309,Groundwater,Water (dissolved),16964
+Dissolved oxygen,7940,0.4680499882103277,Groundwater,Water (dissolved),16964
+Electrical conductivity,8086,0.4766564489507192,Groundwater,Water (dissolved),16964
+Nitrate,13329,0.7857227069087479,Groundwater,Water (dissolved),16964
+Nitrite,9406,0.5544682857816553,Groundwater,Water (dissolved),16964
+Phosphate,4626,0.2726951190756897,Groundwater,Water (dissolved),16964
+Total nitrogen,9,0.0005305352511200188,Groundwater,Water (dissolved),16964
+Total phosphorus,10,0.0005894836123555765,Groundwater,Water (dissolved),16964
+Water temperature,7900,0.46569205376090544,Groundwater,Water (dissolved),16964
+pH,7850,0.46274463569912755,Groundwater,Water (dissolved),16964
+Ammonium,65002,0.7801769146752764,Groundwater,Water (total),83317
+BOD5,17,0.00020403999183840033,Groundwater,Water (total),83317
+Chloride,49941,0.5994094842589147,Groundwater,Water (total),83317
+Dissolved oxygen,59590,0.7152201831558985,Groundwater,Water (total),83317
+Electrical conductivity,59699,0.7165284395741566,Groundwater,Water (total),83317
+Nitrate,69411,0.8330952866761885,Groundwater,Water (total),83317
+Nitrite,59897,0.7189049053614508,Groundwater,Water (total),83317
+Phosphate,40612,0.4874395381494773,Groundwater,Water (total),83317
+Total nitrogen,3468,0.04162415833503367,Groundwater,Water (total),83317
+Total phosphorus,5022,0.06027581405955567,Groundwater,Water (total),83317
+Water temperature,27207,0.3265480034086681,Groundwater,Water (total),83317
+pH,35510,0.42620353589303506,Groundwater,Water (total),83317
+Ammonium,849,0.7539964476021315,Lake,Water (dissolved),1126
+BOD5,130,0.11545293072824156,Lake,Water (dissolved),1126
+Chloride,517,0.4591474245115453,Lake,Water (dissolved),1126
+Dissolved oxygen,370,0.3285968028419183,Lake,Water (dissolved),1126
+Electrical conductivity,282,0.25044404973357015,Lake,Water (dissolved),1126
+Nitrate,1021,0.9067495559502664,Lake,Water (dissolved),1126
+Nitrite,604,0.5364120781527532,Lake,Water (dissolved),1126
+Phosphate,842,0.7477797513321492,Lake,Water (dissolved),1126
+Total nitrogen,93,0.08259325044404973,Lake,Water (dissolved),1126
+Total phosphorus,447,0.3969804618117229,Lake,Water (dissolved),1126
+Water temperature,280,0.24866785079928952,Lake,Water (dissolved),1126
+pH,249,0.2211367673179396,Lake,Water (dissolved),1126
+Ammonium,922,0.34583645911477867,Lake,Water (total),2666
+BOD5,565,0.21192798199549887,Lake,Water (total),2666
+Chloride,1071,0.40172543135783945,Lake,Water (total),2666
+Dissolved oxygen,1634,0.6129032258064516,Lake,Water (total),2666
+Electrical conductivity,1667,0.6252813203300825,Lake,Water (total),2666
+Nitrate,1039,0.38972243060765194,Lake,Water (total),2666
+Nitrite,860,0.3225806451612903,Lake,Water (total),2666
+Phosphate,714,0.2678169542385596,Lake,Water (total),2666
+Total nitrogen,1257,0.4714928732183046,Lake,Water (total),2666
+Total phosphorus,1568,0.5881470367591898,Lake,Water (total),2666
+Water temperature,2137,0.8015753938484621,Lake,Water (total),2666
+pH,2251,0.8443360840210052,Lake,Water (total),2666
+Ammonium,5977,0.7933368728431113,River,Water (dissolved),7534
+BOD5,2514,0.33368728431112293,River,Water (dissolved),7534
+Chloride,2712,0.3599681444119989,River,Water (dissolved),7534
+Dissolved oxygen,2787,0.36992301566233077,River,Water (dissolved),7534
+Electrical conductivity,2101,0.2788691266259623,River,Water (dissolved),7534
+Nitrate,6811,0.9040350411468012,River,Water (dissolved),7534
+Nitrite,4679,0.6210512344040351,River,Water (dissolved),7534
+Phosphate,5686,0.7547119723918237,River,Water (dissolved),7534
+Total nitrogen,844,0.11202548447040085,River,Water (dissolved),7534
+Total phosphorus,2728,0.3620918502787364,River,Water (dissolved),7534
+Water temperature,2129,0.28258561189275283,River,Water (dissolved),7534
+pH,2118,0.28112556410937084,River,Water (dissolved),7534
+Ammonium,10544,0.431618158745753,River,Water (total),24429
+BOD5,15481,0.6337140284088584,River,Water (total),24429
+Chloride,12372,0.5064472553113103,River,Water (total),24429
+Dissolved oxygen,15591,0.6382168733881862,River,Water (total),24429
+Electrical conductivity,14908,0.610258299561996,River,Water (total),24429
+Nitrate,11231,0.45974047238937327,River,Water (total),24429
+Nitrite,8089,0.3311228457980269,River,Water (total),24429
+Phosphate,8399,0.34381268164886,River,Water (total),24429
+Total nitrogen,12871,0.5268737975357157,River,Water (total),24429
+Total phosphorus,15286,0.6257317123091408,River,Water (total),24429
+Water temperature,18586,0.7608170616889762,River,Water (total),24429
+pH,19298,0.7899627491915346,River,Water (total),24429
+Ammonium,1403,0.9709342560553633,Transitional water,Water (dissolved),1445
+BOD5,32,0.022145328719723183,Transitional water,Water (dissolved),1445
+Chloride,39,0.02698961937716263,Transitional water,Water (dissolved),1445
+Dissolved oxygen,103,0.07128027681660899,Transitional water,Water (dissolved),1445
+Nitrate,1384,0.9577854671280277,Transitional water,Water (dissolved),1445
+Nitrite,1415,0.9792387543252595,Transitional water,Water (dissolved),1445
+Phosphate,1279,0.885121107266436,Transitional water,Water (dissolved),1445
+Total nitrogen,297,0.2055363321799308,Transitional water,Water (dissolved),1445
+Total phosphorus,170,0.11764705882352941,Transitional water,Water (dissolved),1445
+Water temperature,67,0.04636678200692042,Transitional water,Water (dissolved),1445
+Ammonium,531,0.2681818181818182,Transitional water,Water (total),1980
+BOD5,101,0.05101010101010101,Transitional water,Water (total),1980
+Chloride,31,0.015656565656565657,Transitional water,Water (total),1980
+Dissolved oxygen,1428,0.7212121212121212,Transitional water,Water (total),1980
+Electrical conductivity,853,0.4308080808080808,Transitional water,Water (total),1980
+Nitrate,511,0.2580808080808081,Transitional water,Water (total),1980
+Nitrite,510,0.25757575757575757,Transitional water,Water (total),1980
+Phosphate,635,0.3207070707070707,Transitional water,Water (total),1980
+Total nitrogen,897,0.453030303030303,Transitional water,Water (total),1980
+Total phosphorus,1041,0.5257575757575758,Transitional water,Water (total),1980
+Water temperature,1785,0.9015151515151515,Transitional water,Water (total),1980
+pH,1794,0.906060606060606,Transitional water,Water (total),1980
