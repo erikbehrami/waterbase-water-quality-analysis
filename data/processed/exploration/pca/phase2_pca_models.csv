@@ -1,0 +1,11 @@
+model_id,water_category,matrix,status,available_rows,fitted_rows,parameters,components_95,mean_imputed_fraction
+pca_01,Coastal water,Water (dissolved),fitted,1361,1200,6,4,0.2529166666666667
+pca_02,Coastal water,Water (total),fitted,3192,2221,10,9,0.2315623592976137
+pca_03,Groundwater,Water (dissolved),fitted,16964,6691,9,8,0.19693120111592688
+pca_04,Groundwater,Water (total),fitted,83317,47999,9,8,0.18699926618841597
+pca_05,Lake,Water (dissolved),fitted,1126,448,10,9,0.35022321428571423
+pca_06,Lake,Water (total),fitted,2666,869,12,11,0.18133870349060224
+pca_07,River,Water (dissolved),fitted,7534,2687,11,10,0.24809689752004604
+pca_08,River,Water (total),fitted,24429,9985,12,10,0.10917209147053918
+pca_09,Transitional water,Water (dissolved),fitted,1445,1418,5,5,0.19055007052186176
+pca_10,Transitional water,Water (total),fitted,1980,918,10,9,0.3160130718954249
