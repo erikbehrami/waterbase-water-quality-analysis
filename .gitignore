@@ -7,3 +7,6 @@ __pycache__/
 
 data/processed/clean.csv
 data/processed/subset.csv
+
+data/powerbi/pvdh_annual_long.csv
+data/powerbi/pvdh_country_year_wide.csv
